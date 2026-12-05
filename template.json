@@ -1,5 +1,5 @@
 {
-  "name": "Chromium 156 Cloud Browser in Your Browser",
+  "name": "Chromium Cloud Browser in Your Browser",
   "description": "Full Chromium browser streamed to a tab, with a login and a saved profile.",
   "category": "Other",
   "tags": [
@@ -91,5 +91,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Chromium 156 Cloud Browser in Your Browser"
 }
